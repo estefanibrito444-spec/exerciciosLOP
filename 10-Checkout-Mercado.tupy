@@ -1,0 +1,14 @@
+# Desconto aplicado
+real valorCompra
+
+# Entrada de dados
+ler (valorCompra)
+
+enquanto valorCompra <= 0.0:
+    escrever("Valor inválido, escreva novamente")
+    ler(valorCompra)
+se valorCompra > 100.0:
+    valorCompra <- valorCompra - (valorCompra * 0.10)
+senão:
+    valorCompra <- valorCompra - (valorCompra * 0.05)
+    escrever ("Valor final é de: ",valorCompra)
